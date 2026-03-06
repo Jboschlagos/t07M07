@@ -1,0 +1,155 @@
+/* public/assets/css/style.css */
+
+/* ── Variables de color Blockbuster ── */
+:root {
+  --bb-azul: #003580;
+  --bb-amarillo: #ffd700;
+  --bb-negro: #1a1a1a;
+  --bb-gris: #2a2a2a;
+  --bb-texto: #f0f0f0;
+}
+
+/* ── Base ── */
+body {
+  background-color: var(--bb-negro);
+  color: var(--bb-texto);
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+/* ── Header ── */
+header {
+  background-color: var(--bb-azul);
+  border-bottom: 4px solid var(--bb-amarillo);
+  padding: 20px;
+}
+
+h1 {
+  color: var(--bb-amarillo);
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.subtitulo {
+  color: var(--bb-texto);
+  font-size: 0.95rem;
+}
+
+.logo {
+  height: 60px;
+}
+
+/* ── Tarjetas ── */
+.card {
+  background-color: var(--bb-gris);
+  border: 1px solid var(--bb-azul);
+  border-radius: 10px;
+  color: var(--bb-texto);
+}
+
+.card-title {
+  color: var(--bb-amarillo);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* ── Inputs ── */
+.form-control {
+  background-color: var(--bb-negro);
+  border: 1px solid var(--bb-azul);
+  color: var(--bb-texto);
+  border-radius: 6px;
+}
+
+.form-control:focus {
+  background-color: var(--bb-negro);
+  border-color: var(--bb-amarillo);
+  color: var(--bb-texto);
+  box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.25);
+}
+
+.form-control::placeholder {
+  color: #777;
+}
+
+.form-label {
+  color: #aaa;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── Botón Blockbuster ── */
+.btn-bb {
+  background-color: var(--bb-amarillo);
+  color: var(--bb-negro);
+  font-weight: 800;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.btn-bb:hover {
+  background-color: #e6c200;
+}
+
+/* ── Mensajes ── */
+.msg {
+  font-size: 0.85rem;
+  min-height: 20px;
+  color: #4caf50;
+}
+
+.msg.error {
+  color: #f44336;
+}
+
+/* ── Lista de items ── */
+.lista {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.item {
+  background-color: var(--bb-negro);
+  border: 1px solid #003580;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+
+.item-titulo {
+  font-weight: bold;
+  color: #fff;
+}
+
+.item-sub {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 3px;
+}
+
+.badge-actor {
+  display: inline-block;
+  background: var(--bb-azul);
+  color: var(--bb-amarillo);
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin: 3px 2px 0 0;
+}
+
+.empty {
+  color: #555;
+  font-style: italic;
+  font-size: 0.85rem;
+}
